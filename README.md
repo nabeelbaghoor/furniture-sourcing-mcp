@@ -7,6 +7,8 @@ A remote MCP server, written in TypeScript, that lets Claude or ChatGPT help an 
 
 This is a public demo. The catalog is mock data (76 pieces), images are placeholders and projects are stored in memory. See [Limits of the demo](#limits-of-the-demo).
 
+![Landing page](screenshot-landing.png)
+
 ## Try it
 
 Ask your assistant things like:
